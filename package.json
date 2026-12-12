@@ -1,5 +1,5 @@
 {
-  "name": "iap-project-setup",
+  "name": "assignment-calendar",
   "version": "0.1.0",
   "description": "Assignment task manager for tracking coursework and deadlines.",
   "main": "src/index.js",

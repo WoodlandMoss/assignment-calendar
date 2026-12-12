@@ -1,4 +1,4 @@
-# IAP Project Setup
+# Assignment Calendar & Task Manager
 
 My IAP project is an assignment task manager. It lets a user create
 assignments with a course, title, and due date, then track which ones are
